@@ -1,0 +1,13 @@
+name: ids-ml
+channels:
+  - defaults
+dependencies:
+  - python=3.11
+  - matplotlib
+  - scikit-learn
+  - seaborn
+  - pandas
+  - pyarrow
+  - jupyter
+  - numpy
+prefix: C:\Users\HP\anaconda3\envs\ids-ml
