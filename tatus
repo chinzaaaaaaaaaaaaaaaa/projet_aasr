@@ -1,0 +1,30 @@
+[33m3570e6b[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m Retrait des modèles du dépôt
+[33m69eded2[m Ajout des notebooks de CV, évaluation et analyse critique
+[33m386b6c1[m Delete robotx.py
+[33me641574[m Add files via upload
+[33m4b7a013[m Add files via upload
+[33mf61fa09[m Delete notebooks/cv_toutes_vs_30_variables.png
+[33m28a0c29[m Delete notebooks/cv_comparaison_modeles.png
+[33m04e7869[m Delete notebooks/graphique_train_test.png
+[33md98fc95[m Delete notebooks/selection_et_validation_croisé_suite.ipynb
+[33m430b6cf[m Delete notebooks/pr_auc_par_classe.png
+[33m3954002[m Delete notebooks/selection_importance.png
+[33m0950fb6[m Delete notebooks/visualisations.ipynb
+[33mfc3aecc[m Delete notebooks/pretraitement_final.ipynb
+[33m722d741[m Add files via upload
+[33m952138e[m Delete notebooks/pretraitement_final.ipynb
+[33m281e5ba[m Ajout des notebooks et résultats
+[33me327513[m Ajout validation croisée des 4 modèles et sélection de variables (30 variables)
+[33me9723f4[m Delete notebooks/prétraitement.ipynb
+[33m3201237[m Delete notebooks/entrainement.ipynb
+[33mb5b745f[m Add files via upload
+[33m47eb3eb[m Add files via upload
+[33ma2341b7[m Add files via upload
+[33mc4dc726[m Delete notebooks/chargement.ipynb
+[33m1b4fbb1[m Delete notebooks/Untitled.ipynb
+[33m57633af[m Save Jupyter notebooks
+[33mc5716ea[m Add files via upload
+[33mf1f702d[m Remplacement des notebooks par les nouvelles versions
+[33mcedd756[m Pretraitement et decoupage train/test
+[33m7375cab[m Structure initiale du projet
+[33mc3822d7[m Initial commit
